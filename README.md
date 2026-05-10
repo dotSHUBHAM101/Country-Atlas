@@ -1,16 +1,70 @@
-# React + Vite
+# 🌍 Country Atlas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Country Explorer web application built using React. It allows users to search and explore detailed information about countries with a smooth and interactive UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🔍 **Debounced Search (Auto Search)**
+  - Search countries in real-time as you type
+  - Optimized API calls using debouncing
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🌗 **Dark / Light Mode**
+  - Toggle between themes for better user experience
+  - Clean and minimal UI design
 
-## Expanding the ESLint configuration
+- 🌐 **Country Data Fetching**
+  - Fetches real-time data using REST API
+  - Displays:
+    - Country Name
+    - Capital
+    - Population
+    - Languages
+    - Currency
+    - Borders
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🔗 **External Navigation**
+  - "Know More" button redirects users to the country's Wikipedia page
+
+- ⚡ **Fast & Responsive UI**
+  - Smooth rendering and mobile-friendly layout
+
+---
+
+## 🛠 Tech Stack
+
+- **React (Vite)**
+- **JavaScript (ES6+)**
+- **HTML5**
+- **CSS3**
+- **REST Countries API**
+
+---
+
+## 📸 Screenshots
+
+### 🌞 Light Mode
+
+<img width="894" height="922" alt="WhatsApp Image 2026-05-10 at 00 30 15" src="https://github.com/user-attachments/assets/ad39e8f7-1714-48b2-9f93-53ac96150dcf" />
+
+
+### 🌙 Dark Mode
+
+<img width="395" height="465" alt="image" src="https://github.com/user-attachments/assets/708cdfda-ee39-4220-9dc3-d5874de71555" />
+
+
+---
+
+
+
+## 🧠 Key Concepts Used
+
+- React Hooks (`useState`, `useEffect`)
+- Custom Hooks (Debouncing)
+- Conditional Rendering
+- API Handling & Data Transformation
+- Responsive UI Design
+
+---
+
