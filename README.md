@@ -51,7 +51,8 @@ A modern and responsive Country Explorer web application built using React. It a
 
 ### 🌙 Dark Mode
 
-<img width="395" height="465" alt="image" src="https://github.com/user-attachments/assets/708cdfda-ee39-4220-9dc3-d5874de71555" />
+<img width="694" height="465" alt="image" src="https://github.com/user-attachments/assets/b7ff069b-5a32-4ef0-a93d-d56e78d0717f" />
+
 
 
 ---
